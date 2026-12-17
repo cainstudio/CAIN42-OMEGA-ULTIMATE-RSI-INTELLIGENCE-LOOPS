@@ -1,0 +1,14 @@
+27004 evaluations, 20 seeds, 3 domains; per-task rows agree with every seed summary
+
+Figures as reported
+StrEditDSL   G3_IMPROVED_DISC - G2_FLAT_LIB: +15.77 points [+10.57, +20.97] over seeds, better 17 worse 0 | all operations 0.893x | task families better 24 worse 1 of 54 
+Grid2DDSL    G6_ZERO_SHOT - G0_EQ_LEDGER_G6: +12.50 points [+9.79, +15.21] over seeds, better 20 worse 0 | all operations 1.910x | task families better 15 worse 3 of 41 
+StrEditDSL   G5_COMPOUND - G4_META_EVAL: -0.37 points [-1.48, +0.74] over seeds, better 5 worse 5 | all operations 1.365x | task families better 3 worse 7 of 54 
+StrEditDSL   G5_COMPOUND - G3_IMPROVED_DISC: -0.37 points [-1.48, +0.74] over seeds, better 5 worse 5 | all operations 1.787x | task families better 3 worse 7 of 54 
+LogicCircDSL G6_ZERO_SHOT - G0_EQ_LEDGER_G6: +3.75 points [+1.85, +5.65] over seeds, better 12 worse 0 | all operations 1.257x | task families better 4 worse 0 of 34 
+LogicCircDSL G6_ZERO_SHOT - G6_NO_META_EVAL: +0.00 points [+0.00, +0.00] over seeds, better 0 worse 0 | all operations 1.123x | task families better 0 worse 0 of 34 
+
+Against plain search with duplicate removal and no learning, from the same files (its operations are not matched)
+StrEditDSL   G3_IMPROVED_DISC - G0_OE_ONLY: -0.19 points [-2.56, +2.19] over seeds, better 9 worse 4 | all operations 1.269x | task families better 3 worse 10 of 54 
+StrEditDSL   G2_FLAT_LIB - G0_OE_ONLY: -15.96 points [-21.81, -10.12] over seeds, better 0 worse 15 | all operations 1.421x | task families better 1 worse 22 of 54 
+Grid2DDSL    G6_ZERO_SHOT - G0_OE_ONLY: +8.64 points [+5.97, +11.30] over seeds, better 18 worse 1 | all operations 2.014x | task families better 12 worse 3 of 41 

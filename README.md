@@ -17,6 +17,7 @@ AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
 
 ## Read next
 - [Stage 0: check of the old headline numbers](stage0/BASELINE_CHECK.md)
+- [Source check of V13, stage 2b and the learning-cost finding](stage0/FRONTIER_CHECK.md), with five rules for new generations
 - [Staged plan, draft](PLAN_DRAFT.md): which arms run, in what order, and what stops them
 - [Levels](LEVELS.md): how the project's levels 0 to 5 map to the published ladder
 
